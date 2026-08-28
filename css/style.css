@@ -1,0 +1,165 @@
+:root {
+    --colore-sfondo: #141414;
+    --colore-testo: #F5F5F1;
+    --colore-accento: #E63946;
+    --colore-card: #2A2A2A;
+    --colore-testo-secondario: #B3B3B3;
+
+    --font-titoli: 'Bebas Neue', sans-serif;
+    --font-corpo: 'Inter', sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--colore-sfondo);
+    color: var(--colore-testo);
+    font-family: var(--font-corpo);
+    line-height: 1.6;
+    padding: 2rem;
+}
+h1 {
+    font-family: var(--font-titoli);
+    font-size: 3rem;
+    color: var(--colore-accento);
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.03em;
+}
+#container,
+#lista-preferiti {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+.card{
+    background-color: var(--colore-card);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0px 5px 8px rgba(225, 88, 88, 0.5);
+}
+
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+.card h2 {
+    font-family: var(--font-titoli);
+    color: var(--colore-accento);
+    font-size: 1.2rem;
+    padding: 0.75rem 0.75rem 0.25rem;
+}
+
+.card p {
+    padding: 0 0.75rem 0.75rem;
+    margin-top: 0.3rem;
+    font-size: 0.9rem;
+    color: var(--colore-testo-secondario);
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    max-height: 5.76rem;
+}
+
+form {
+    display: flex;
+    gap: 0.75rem;
+    max-width: 500px;
+    margin-bottom: 2rem;
+}
+
+#input {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border: 2px solid var(--colore-card);
+    border-radius: 6px;
+    background-color: var(--colore-card);
+    color: var(--colore-testo);
+    font-family: var(--font-corpo);
+    font-size: 1rem;
+}
+
+#input:focus {
+    outline: none;
+    border-color: var(--colore-accento);
+}
+
+button {
+    padding: 0.75rem 1.5rem;
+    background-color: var(--colore-accento);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-family: var(--font-corpo);
+    font-weight: 500;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #c62d3a;
+}
+#carica-altri {
+    display: none;
+    margin: auto;
+    margin-top: 1rem;
+}
+
+#dettaglio {
+    max-width: 700px;
+    margin: 3rem auto 0;
+    background-color: var(--colore-card);
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+    display: none;
+}
+
+#dettaglio h3 {
+    font-family: var(--font-titoli);
+    font-size: 2.2rem;
+    color: var(--colore-accento);
+    margin-bottom: 1rem;
+}
+
+#dettaglio img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+}
+
+#dettaglio p {
+    margin-bottom: 0.75rem;
+    color: var(--colore-testo-secondario);
+}
+#mostra-preferiti {
+    margin-bottom: 1.5rem;
+    background-color: var(--colore-card);
+    border: 2px solid var(--colore-accento);
+    color: var(--colore-accento);
+}
+
+#mostra-preferiti:hover {
+    background-color: var(--colore-accento);
+    color: white;
+}
